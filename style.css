@@ -1,0 +1,112 @@
+/* 1️⃣ Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* easier sizing calculations */
+  font-family: sans-serif;
+}
+
+/* 2️⃣ Body Setup */
+body {
+  background-color: bisque;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 3️⃣ Container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 1.5rem;
+}
+
+/* 4️⃣ Main Title */
+h1 {
+  color: #fff; /* more contrast than aliceblue */
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* 5️⃣ Board */
+.board {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+
+/* 6️⃣ Lists */
+.list {
+  background-color: #e3e4e8;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 30%;
+  min-height: 400px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  position: relative;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.list:hover{
+
+background-color: #d1d3d8 !important;
+  border: 2px dashed #888;
+  transform: scale(1.02);
+
+}
+
+/* List Hover Highlight */
+.list.over {
+  background-color: #d1d3d8 !important;
+  border: 2px dashed #888;
+  transform: scale(1.02);
+}
+
+/* List Title */
+.list h2 {
+  color: #555;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+/* 7️⃣ Cards */
+.card {
+  background-color: #fff;
+  color: #333;
+  padding: 1rem;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  cursor: grab;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Card Dragging Style */
+.card:active {
+  cursor: grabbing;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+/* Hide Card While Dragging */
+.hide {
+  display: none;
+}
+
+/* 8️⃣ Responsive */
+@media (max-width: 768px) {
+  .board {
+    flex-direction: column;
+    align-items: center;
+  }
+  .list {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}
+
